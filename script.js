@@ -36,15 +36,15 @@ function initMap() {
     }).setView([23.8103, 90.4125], 14);
 
     // Standard OpenStreetMap Tile Layer
-    baseLayers.standard = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-        attribution: 'Geo-Calculator © 2026 Rashedul Islam'
+    baseLayers.standard = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors | Geo-Calculator &copy; 2026 Rashedul Islam'
     }).addTo(map);
 
     // Google Hybrid Satellite Layer
-    baseLayers.satellite = L.tileLayer('https://{s}.google.com/vt/lyrs=y&x={x}&y={y}&z={z}', {
+    baseLayers.satellite = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
         maxZoom: 20,
-        subdomains: ['mt0', 'mt1', 'mt2', 'mt3'],
-        attribution: 'Geo-Calculator © 2026 Rashedul Islam'
+        maxNativeZoom: 18,
+        attribution: 'Imagery &copy; Esri, Maxar, Earthstar Geographics, and the GIS User Community | Geo-Calculator &copy; 2026 Rashedul Islam'
     });
 
     // Corner Mini Zoom Magnifier Map
@@ -59,10 +59,10 @@ function initMap() {
         keyboard: false
     }).setView([23.8103, 90.4125], 18);
 
-    miniBaseLayers.standard = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(miniMap);
-    miniBaseLayers.satellite = L.tileLayer('https://{s}.google.com/vt/lyrs=y&x={x}&y={y}&z={z}', {
+    miniBaseLayers.standard = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(miniMap);
+    miniBaseLayers.satellite = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
         maxZoom: 20,
-        subdomains: ['mt0', 'mt1', 'mt2', 'mt3']
+        maxNativeZoom: 18
     });
 
     map.on('click', handleMapClick);

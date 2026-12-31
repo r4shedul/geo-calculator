@@ -1,6 +1,6 @@
 # Geo-Calculator
 
-Geo-Calculator is a high-precision, web-based geospatial measurement application designed to calculate distances, areas, perimeters, road routes, and live GPS tracks. It is specifically optimized for both desktop and mobile users, featuring a clean glassmorphism UI and a dedicated precision magnifier for accurate marker placement.
+Geo-Calculator is a web-based geospatial measurement application designed to calculate distances, areas, perimeters, road routes, and live GPS tracks. It is specifically optimized for both desktop and mobile users, featuring a clean glassmorphism UI and a dedicated precision magnifier for accurate marker placement.
 
 ## 🚀 Features
 
@@ -8,7 +8,7 @@ Geo-Calculator is a high-precision, web-based geospatial measurement application
 * **Distance**: Precise point-to-point measurements with segment-by-segment breakdowns.
 * **Area**: Calculate polygon areas with automatic conversion into local land units (Shatangsho/Decimal, Katha, Bigha) and standard units (sq ft, Acre, Hectare).
 * **Perimeter/Loop**: Measure closed loops with support for multiple rounds.
-* **Road Distance**: Real-time driving/walking distance calculations via OSRM integration.
+* **Road Distance**: Real-time driving distance calculations via OSRM integration.
 * **GPS Tracking**: Live tracking of your path, elapsed time, and average travel speed.
 
 
@@ -25,7 +25,7 @@ Geo-Calculator is a high-precision, web-based geospatial measurement application
 
 ## 💻 How to Run
 
-1. Clone this repository: `git clone <your-repo-url>`
+1. Clone this repository: `git clone https://github.com/r4shedul/geo-calculator`
 2. Open `index.html` directly in your browser.
 3. No build step is required!
 
